@@ -720,6 +720,68 @@
         }
       ],
       "changeNote": "İlk sürüm: Resmi Square ürün belgeleri masa planı ve masa durumu takibi için örnek olarak incelendi. Önerilen kafe ve PlayStation kafe akışları FuLab tasarımıdır; bunlar mevcut ürün özellikleri veya ölçülmüş saha sonuçları olarak ileri sürülmemektedir."
+    },
+    {
+      "slug": "google-ai-arama-gorunurluk-kontrol-listesi",
+      "title": "Google’ın AI aramalarında görünürlük: işletmeler için kontrol listesi",
+      "description": "AI Overviews ve AI Mode için Google’ın resmî yönlendirmelerine dayalı içerik, teknik erişilebilirlik ve ölçüm kontrol listesi.",
+      "category": "Araştırmalar",
+      "author": "FuLab Araştırmalar",
+      "updatedAt": "2026-12-05",
+      "summary": "Google’ın AI arama özelliklerinde görünmek için özel bir sıralama hilesi veya garanti yoktur. Google’ın güncel belgeleri temel SEO ilkelerine, erişilebilir sayfalara, faydalı ve özgün içeriğe, Search Console ölçümüne odaklanıyor.",
+      "sections": [
+        {
+          "heading": "AI arama görünürlüğü ne anlama geliyor?",
+          "text": "Google AI Overviews ve AI Mode, arama yanıtlarında web kaynaklarına bağlantılar gösterebilir. Google, bu deneyimleri temel Search sıralama ve kalite sistemleriyle ilişkilendiriyor. Bir sayfanın taranabilir ve dizine eklenmiş olması görünme olasılığı için önemlidir; yine de Google her sayfanın gösterileceğini garanti etmez. Bu nedenle “AI sonuçlarında birinci sıra” vaadi gerçekçi bir hedef değildir."
+        },
+        {
+          "heading": "Özel bir GEO hilesi aramayın",
+          "text": "Google’ın güncel rehberi, AI arama özellikleri için özel bir schema.org işaretlemesi veya llms.txt dosyası gerekmediğini; küçük parçalara ayırmanın da zorunlu olmadığını söylüyor. Yapısal veriyi, yalnızca sayfanın içeriğiyle eşleştiği ve mevcut zengin sonuç kurallarına uyduğu durumlarda genel SEO için kullanın. Herhangi bir eklentinin tek başına AI sonuçlarında görünme garantisi verdiğini varsaymayın."
+        },
+        {
+          "heading": "İçeriği gerçek müşteri sorularına göre kurun",
+          "text": "FuLab’ın önerisi her ürün veya hizmet sayfasında tek bir temel ihtiyaca açık yanıt vermektir: kim için, hangi iş akışında, hangi sınırlar içinde ve hangi sonraki adımla? Örneğin masa yoğunluğu takibinde hangi masa durumlarının personel tarafından güncellendiğini, hangi verinin raporlandığını ve otomatik algılama için ek entegrasyon gerekip gerekmediğini açıkça anlatın. Kendi testiniz, görseliniz veya süreç örneğiniz varsa yöntemi ve kapsamı belirtin; yoksa örneği öneri veya varsayım olarak etiketleyin."
+        },
+        {
+          "heading": "Teknik erişilebilirliği gözden geçirin",
+          "text": "Önemli sayfaların herkese açık ve taranabilir olduğunu, doğru canonical adres kullandığını, robots veya noindex ayarlarıyla engellenmediğini ve site içindeki bağlantılarla bulunabildiğini kontrol edin. Başlıkları ve bölümleri ziyaretçinin kolay okuyacağı şekilde düzenleyin; sayfa görsellerini anlamlı alt metinlerle açıklayın. Google’ın yönlendirmesine göre AI özellikleri için ayrıca yeni bir teknik SEO katmanı oluşturmak gerekmez; mevcut Arama teknik gereklilikleri ve SEO temelleri geçerliliğini korur."
+        },
+        {
+          "heading": "AI ile içerik hazırlarken editör kontrolü ekleyin",
+          "text": "AI araştırma ve taslak hazırlamada yardımcı olabilir, ancak ürün özellikleri, fiyat, entegrasyon ve sonuç iddiaları yayın öncesinde doğrulanmalıdır. Gerçek kullanım verisi olmayan bir süre tasarrufunu müşteri sonucu gibi sunmayın. Google, yapay zekâyla üretilmiş olmasından bağımsız olarak içeriğin doğruluğuna, faydasına ve özgün değerine odaklanılmasını; arama sıralamalarını manipüle etmek için çok sayıda düşük değerli sayfa üretmekten kaçınılmasını öneriyor."
+        },
+        {
+          "heading": "Search Console ile neyi izleyebilirsiniz?",
+          "text": "Search Console’daki AI görünürlük raporları ve Insights, varsa, Google’ın AI deneyimlerinde sayfa ve konu görünürlüğünü incelemek için kullanılabilir. Standart Arama sonuçları Performans raporunda sorgu, sayfa, gösterim, tıklama, tıklama oranı ve ortalama konum ölçümleri bulunur. Ortalama konum, farklı arama ve gösterimlerin ortalamasıdır; tek bir kullanıcının her aramada göreceği sabit sıra değildir. FuLab’ın önerisi önce yüksek gösterim alan sayfaları ve sorguları belirleyip, ziyaretçinin aradığı yanıtla sayfadaki içeriği karşılaştırmaktır."
+        },
+        {
+          "heading": "30 günlük başlangıç planı",
+          "text": "FuLab’ın önerdiği pilotta üç önemli sayfa seçin: ana hizmet, ürün ve ilgili rehber. İlk hafta Search Console verisini ve indeks durumunu kaydedin. İkinci hafta eksik yanıtları, desteklenmeyen iddiaları ve teknik engelleri düzenleyin. Sonraki haftalarda aynı sayfaların gösterim, tıklama ve sorgu değişimlerini karşılaştırın; yapılan değişiklikleri tarihleyin. Bu plan bir test önerisidir; belirli sürede sıralama veya trafik artışı vaat etmez."
+        },
+        {
+          "heading": "Ölçülmemiş sonuçları açıkça ayırın",
+          "text": "Bu rehberde FuLab web sitesi için Search Console verisi analiz edilmemiştir ve herhangi bir AI görünürlüğü ya da sıralama sonucu ölçülmemiştir. Kontrol listesi Google’ın yayınladığı genel belgeler ile FuLab’ın içerik ve ölçüm önerilerini bir araya getirir. Gerçek performans değerlendirmesi için doğrulanmış Search Console mülküne ait tarih aralığı, sorgu ve sayfa verileri gerekir."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Google Search Central — Google Arama’daki üretken AI özellikleri için rehber",
+          "url": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
+        },
+        {
+          "label": "Google Search Central — AI özellikleri ve web siteniz",
+          "url": "https://developers.google.com/search/docs/appearance/ai-features"
+        },
+        {
+          "label": "Google Search Central — Web sitenizde üretken AI içeriği kullanımı",
+          "url": "https://developers.google.com/search/docs/fundamentals/using-gen-ai-content"
+        },
+        {
+          "label": "Google Search Console Yardım — Arama Performansı raporunda görevler",
+          "url": "https://support.google.com/webmasters/answer/17010961"
+        }
+      ],
+      "changeNote": "İlk sürüm, 5 Aralık 2026. Teknik yönlendirmeler Google Search Central ve Search Console belgeleriyle kontrol edildi. 30 günlük çalışma planı FuLab önerisidir; siteye ait ölçülmüş sıralama veya trafik sonucu içermez."
     }
   ]
 }
