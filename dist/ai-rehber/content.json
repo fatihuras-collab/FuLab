@@ -782,6 +782,72 @@
         }
       ],
       "changeNote": "İlk sürüm, 5 Aralık 2026. Teknik yönlendirmeler Google Search Central ve Search Console belgeleriyle kontrol edildi. 30 günlük çalışma planı FuLab önerisidir; siteye ait ölçülmüş sıralama veya trafik sonucu içermez."
+    },
+    {
+      "slug": "web-ai-asistani-erisilebilirlik-kontrol-listesi",
+      "title": "Web sitenize AI sohbet asistanı eklerken erişilebilirlik için 7 kontrol",
+      "description": "Web sohbet asistanlarında klavye kullanımı, alan etiketleri, duyurulan durumlar, kontrast, mobil odak ve insana aktarım için WCAG 2.2 kaynaklı uygulama kontrol listesi.",
+      "category": "Uygulama rehberi",
+      "author": "FuLab Araştırmalar",
+      "updatedAt": "2026-12-12",
+      "summary": "Bir sohbet penceresinin erişilebilir olması yalnızca görünüşüne bağlı değildir. Klavye ile kullanım, alan etiketleri, yanıt ve hata duyuruları, kontrast, mobil odak ve insan desteğine geçiş birlikte incelenmelidir. Bu rehber resmi WCAG 2.2 kaynaklarına dayalı bir ürün kontrol listesidir; uygunluk belgesi veya ölçülmüş kullanıcı sonucu değildir.",
+      "sections": [
+        {
+          "heading": "1. Sohbet asistanını bir arayüz akışı olarak değerlendirin",
+          "text": "Asistanı açma, mesaj yazma, gönderme, yanıtı okuma, kapatma ve gerekirse bir kişiye ulaşma adımlarını baştan sona tek bir görev olarak çizin. Her adımda kullanıcı hangi kontrolü arayacağını, hangi veriyi gireceğini ve hata olduğunda nasıl devam edeceğini anlayabilmeli. FuLab'ın önerisi, önce tek bir kullanım senaryosu seçip bu akışın kontrollerini incelemektir; bu yöntem tek başına WCAG uygunluğu kanıtlamaz."
+        },
+        {
+          "heading": "2. Fare olmadan açın, yazın, gönderin ve çıkın",
+          "text": "Klavye ile sekme sırasını izleyerek sohbet başlatıcısına, giriş alanına, gönder düğmesine ve kapatma kontrolüne ulaşın. Her işlem klavyeyle yapılabilmeli; görünür odak göstergesi hangi kontrolde olduğunuzu anlatmalı. Sohbet açılışında odağın nereye gittiğini ve kapatınca nereye döndüğünü tutarlı tasarlayın. Sabit üst bilgi, alt çubuk veya sohbet kutusu odaktaki kontrolü örtmemeli. WCAG 2.2 klavye kullanımı ve odağın görünür kalması için ölçülebilir kriterler tanımlar."
+        },
+        {
+          "heading": "3. Giriş alanlarını anlaşılır biçimde adlandırın",
+          "text": "Mesaj alanına görünür bir etiket verin; örneğin “Mesajınızı yazın”. “Gönder” ve “Sohbeti kapat” gibi düğmelerin adı, simgesine bakmadan da anlaşılmalı. Placeholder metni tek başına kalıcı etiket olarak kullanmayın; alan odaklandığında silinirse kullanıcı ne gireceğini unutabilir. Telefon veya e-posta gibi özel bilgi isteniyorsa bunun nedenini ve isteğe bağlı olup olmadığını belirtin. W3C, kullanıcı girdisi beklenen kontrollerde etiket veya talimat sağlanmasını ister."
+        },
+        {
+          "heading": "4. Yanıt, bekleme ve hata durumlarını duyurun",
+          "text": "“Yanıt hazırlanıyor”, “Mesaj gönderildi”, “Bağlantı kurulamadı” ve “Ekibimize aktarılıyor” gibi durumlar görsel olarak değiştiğinde ekran okuyucu kullanan kişiye de ulaştığından emin olun. Durum mesajını uygun programatik rol veya özelliklerle duyurun; her normal güncellemede odağı kullanıcıdan koparmayın. Hata halinde ne olduğunu ve tekrar deneme ya da başka kanala geçme seçeneğini açıkça yazın. WCAG 4.1.3, odak almayan durum mesajlarının yardımcı teknolojiyle belirlenebilmesini ele alır."
+        },
+        {
+          "heading": "5. Metin, düğme ve durum göstergelerini ayırt edilebilir tutun",
+          "text": "Normal metin için en az 4,5:1; büyük metin için en az 3:1 kontrast hedeflerini kontrol edin. Düğme, simge ve seçili/odaklı durumları anlatmak için gereken görsel ipuçlarının komşu renklere göre kontrastını da ölçün. Bir mesajın hata olduğunu yalnızca kırmızı renkle anlatmayın; “Mesaj gönderilemedi” gibi metin ekleyin. Bu oranlar ilgili WCAG kriterlerinin ölçülebilir eşikleridir; tasarım incelemesinde kullanılan renk çifti ve test aracını kaydedin."
+        },
+        {
+          "heading": "6. Mobil ekranda odak ve içerik çakışmasını önleyin",
+          "text": "Sohbet balonu, açılır panel veya sabit alt çubuk ekrandaki diğer kontrolleri kapatabilir. Dar ekranda panelin boyutunu ve kaydırmasını kontrol edin; odaktaki alan görünür kalsın ve kullanıcı sayfa içeriğine geri dönebilsin. Büyütme ve dar ekran denemelerini pilot kontrol listesine ekleyin. WCAG 2.2, klavye odağındaki bileşenin yazar tarafından oluşturulan içerikle tamamen gizlenmemesi için ayrı bir kriter içerir."
+        },
+        {
+          "heading": "7. İnsan desteğine geçişi erişilebilir tutun ve deneyin",
+          "text": "AI yanıtı yetersiz kaldığında kullanıcıya e-posta, telefon, WhatsApp veya ekip aktarımı gibi gerçek bir sonraki adım gösterin; yalnızca simgeyle veya renk değişimiyle yetinmeyin. Aktarılacak mesajın kapsamını açıkça belirtin ve mümkünse kullanıcının önceki bilgisini yeniden yazmasını önleyin. Pilot öncesi klavye ile tüm akışı tamamlayın, yakınlaştırmada ekranı inceleyin, ekran okuyucuyla durum ve hata mesajlarını dinleyin. Farklı yardımcı teknoloji kullanan kişilerle test yapmak ek sorunları ortaya çıkarabilir. Bu bölüm FuLab'ın uygulama önerisidir; burada yapılmış bir kullanıcı testi veya uygunluk denetimi iddiası yoktur."
+        }
+      ],
+      "sources": [
+        {
+          "label": "W3C — Web Content Accessibility Guidelines (WCAG) 2.2",
+          "url": "https://www.w3.org/TR/WCAG22/"
+        },
+        {
+          "label": "W3C WAI — WCAG 2.1.1 Klavye",
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/keyboard"
+        },
+        {
+          "label": "W3C WAI — WCAG 3.3.2 Etiketler veya talimatlar",
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/labels-or-instructions"
+        },
+        {
+          "label": "W3C WAI — WCAG 4.1.3 Durum mesajları",
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/status-messages.html"
+        },
+        {
+          "label": "W3C WAI — WCAG 1.4.3 Metin kontrastı",
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html"
+        },
+        {
+          "label": "W3C WAI — WCAG 1.4.11 Metin dışı kontrast",
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast"
+        }
+      ],
+      "changeNote": "İlk sürüm: W3C WCAG 2.2 kaynaklarından oluşturulmuş uygulama kontrol listesi. FuLab'ın önerileri resmi başarı kriterlerinden ayrılmıştır; müşteri testi, ölçülmüş sonuç veya uygunluk beyanı değildir."
     }
   ]
 }
