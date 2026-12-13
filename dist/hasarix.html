@@ -43,6 +43,9 @@
 .hasarix-steps h3{font-size:16px;margin:12px 0 8px}
 .hasarix-steps p{font-size:13px;color:var(--muted)}
 .hasarix-disclaimer{font-size:13px!important;color:#9daac0!important;margin-top:20px!important}
+.hasarix-video{justify-self:center;width:100%;max-width:340px;text-align:center}
+.hasarix-video video{display:block;width:100%;aspect-ratio:9/16;border:1px solid #2c3c55;border-radius:16px;background:#0c1421;box-shadow:0 22px 75px #0005}
+.hasarix-video p{color:#9cafc9!important;font-size:13px!important;margin-top:12px!important}
 .hasarix-bottom{margin-top:38px;display:flex;align-items:center;justify-content:space-between;gap:24px;padding:26px;border:1px solid #31425b;border-radius:10px;background:linear-gradient(120deg,#122338,#101523)}
 @media(max-width:850px){.hasarix-hero{grid-template-columns:1fr;gap:35px;padding-top:48px;padding-bottom:55px}.hasarix-preview{max-width:600px}.hasarix-steps{grid-template-columns:repeat(2,1fr)}.hasarix-steps article:last-child{grid-column:1/-1}.hasarix-grid{grid-template-columns:1fr 1fr}}
 @media(max-width:560px){.hasarix-hero h1{font-size:46px;letter-spacing:-2px}.hasarix-grid,.hasarix-steps{grid-template-columns:1fr}.hasarix-steps article:last-child{grid-column:auto}.hasarix-bottom{display:block}.hasarix-bottom .button{margin-top:18px}.hasarix-preview{padding:18px}}
@@ -61,12 +64,14 @@
 <div><div class="breadcrumb"><a href="/">Ana sayfa</a><span aria-hidden="true">/</span><span>Hasarix</span></div><div class="hasarix-label">FULAB ÜRÜNÜ / HASAR DOSYASI ASİSTANI</div>
 <h1>Hasar dosyası<br><span class="gradient">cebinizde bitsin.</span></h1>
 <p>Kaporta ve boya atölyeleri için araç kabulünden eksper raporuna uzanan dosya akışını telefonunuzdan düzenleyin. Fotoğraflar, işçilik ve parça kalemleri, formlar ve e-posta tek dosyada bir araya gelsin.</p>
-<div class="hasarix-actions"><a class="button primary" href="/iletisim.html?konu=hasarix">Hasarix demosu isteyin <span>↗</span></a><a class="button secondary" href="#nasil-calisir">Nasıl çalışır? ↓</a></div>
+<div class="hasarix-actions"><a class="button primary" href="/iletisim.html?konu=hasarix">Hasarix demosu isteyin <span>↗</span></a><a class="button secondary" href="#tanitim">Videoyu izleyin ↓</a></div>
 </div>
-<div class="hasarix-preview" aria-label="Hasarix örnek hasar dosyası ekranı">
-<div class="hasarix-preview-head"><span>HASARIX / ÖRNEK DOSYA</span><b>● Dosya hazır</b></div>
-<div class="case-card"><small>ARAÇ KABULÜ</small><strong>34 ••• 42 · Dosya özeti</strong><div class="case-line"></div><div class="case-data"><span><b>Araç bilgisi</b>Kontrol edildi</span><span><b>Dosya durumu</b>Taslak</span><span><b>Fotoğraf aşamaları</b>Gruplanmış</span><span><b>Rapor</b>Ön izleme</span></div></div>
-<div class="case-card"><small>İŞ AKIŞI</small><strong>Araç → Fotoğraflar → Hesap → Rapor → E-posta</strong></div>
+<div class="hasarix-video" id="tanitim">
+<video controls playsinline preload="metadata" poster="assets/hasarix-tanitim-kapak.jpg" aria-label="Hasarix tanıtım videosu, 80 saniye">
+<source src="assets/hasarix-tanitim.mp4" type="video/mp4">
+Tarayıcınız videoyu oynatamıyor. <a href="assets/hasarix-tanitim.mp4">Videoyu indirin</a>.
+</video>
+<p>1 dakikada Hasarix: ruhsat, fotoğraf, form, rapor ve e-posta tek uygulamada.</p>
 </div>
 </section>
 <section class="section sector-section"><div class="container"><div class="eyebrow">ATÖLYEDEKİ DOSYA AKIŞI</div><h2>Parçalı işleri<br><span class="muted">tek dosyada toplayın.</span></h2>
