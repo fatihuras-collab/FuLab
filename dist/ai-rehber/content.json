@@ -782,6 +782,76 @@
         }
       ],
       "changeNote": "İlk sürüm, 5 Aralık 2026. Teknik yönlendirmeler Google Search Central ve Search Console belgeleriyle kontrol edildi. 30 günlük çalışma planı FuLab önerisidir; siteye ait ölçülmüş sıralama veya trafik sonucu içermez."
+    },
+    {
+      "slug": "otomasyon-guncelleme-test-yayin-kontrol-listesi",
+      "title": "AI otomasyonunu güncellerken: test ve yayın kontrol listesi",
+      "description": "n8n ve benzeri iş akışlarında değişikliği test ortamında deneme, gözden geçirme, kontrollü yayımlama ve geri dönüş planı için pratik kontrol listesi.",
+      "category": "İş akışları",
+      "author": "FuLab Araştırmalar",
+      "updatedAt": "2026-12-20",
+      "summary": "Canlı bir otomasyonda küçük görünen değişiklikler CRM kaydını, mesajı veya başka bir dış işlemi etkileyebilir. Bu rehber; değişikliği kaydetme, güvenli test, ikinci gözle inceleme ve yayın sonrası kontrol için FuLab tarafından önerilen bir yöntem sunar. Müşteri üzerinde yapılmış test veya ölçülmüş başarı sonucu içermez.",
+      "sections": [
+        {
+          "heading": "Değişikliğin kapsamını yayın öncesinde netleştirin",
+          "text": "Tek bir iş ihtiyacını seçin ve nelerin değişeceğini yazın: tetikleyici, alan eşlemesi, model yönergesi, onay adımı veya hedef sistem. Hangi veriyle başlayacağını, hangi kaydı ya da mesajı üreteceğini ve kimlerin etkileneceğini belirleyin. FuLab’ın önerdiği değişiklik notunda iş sahibi, beklenen davranış, test örnekleri, yayın zamanı ve geri dönüş sorumlusu bulunur. Büyük bir akışı tek seferde yenilemek yerine birbiriyle ilişkili küçük değişiklikleri ayrı ayrı inceleyin."
+        },
+        {
+          "heading": "Geliştirme ve canlı iş akışlarını ayırın",
+          "text": "n8n’in güncel belgeleri, geliştirme ve üretim için farklı ortamların canlı iş akışını bozmadan değişiklik denemeye yardımcı olabileceğini açıklıyor. n8n’de klasik ortamlar ayrı n8n örnekleri ile Git dalları üzerinden çalışır; yeni ortam sürümü 2.47.0’dan itibaren Enterprise planlarında önizleme olarak sunuluyor. Klasik ortamların plan koşulları da n8n Cloud Enterprise ve kendi sunucusunda Business/Enterprise şeklinde belgelenmiş. Kullandığınız n8n sürümünü ve planınızı yayın gününde resmî belgelerden kontrol edin. Her hesapta aynı özelliklerin açık olduğunu varsaymayın."
+        },
+        {
+          "heading": "Sürüm kaydı tutun, sırları Git’e koymayın",
+          "text": "Bir Git dalı veya eşdeğer sürüm kaydı üzerinden değişiklikleri izleyin. n8n kaynak kontrolü bütün Git işlevlerini uygulamaz; pull request inceleme ve birleştirme adımları Git sağlayıcısında yapılır. n8n belgelerine göre Git’e iş akışlarıyla birlikte kimlik bilgisi ve değişken tanımları gidebilir, ancak kimlik doğrulama sırları ve değişken değerleri Git’te saklanmaz; hedef ortamda ayrı tanımlanır. Depoya gerçek parola, API anahtarı, müşteri içeriği veya üretim çıktısı eklemeyin. Test ve üretim kimlik bilgilerini karıştırmadığınızı ayrıca kontrol edin."
+        },
+        {
+          "heading": "Aynı test listesini değişiklikten önce ve sonra çalıştırın",
+          "text": "FuLab’ın önerdiği küçük test kümesi normal bir kayıt, eksik alan, yanlış biçim, tekrar gelen olay, zaman aşımı, yetkisi olmayan kullanıcı, dış servisin yanıt vermemesi ve AI çıktısının belirsiz kaldığı örnekleri kapsar. Test ortamında gerçek müşteriye mesaj, ödeme, sipariş veya kalıcı kayıt göndermeyen test bağlantıları kullanın. Her örnek için beklenen sonuç ile gerçekleşen sonucu kaydedin; insan onayı gereken adımı da deneyin. Eşik ve kabul ölçütlerini pilot başlamadan belirleyin. Bu yazıda gerçek müşteri testi yapılmış veya doğruluk oranı ölçülmüş değildir."
+        },
+        {
+          "heading": "Değişikliği ikinci bir kişiyle gözden geçirin",
+          "text": "Yayın talebinde neyin değiştiğini ve test kanıtını gösterin. İkinci göz; alıcı adresini, veri alanlarını, izinleri, hata yolunu, tekrar çalıştırma davranışını ve yanlış AI yanıtında insan devrini kontrol etsin. GitHub’da pull request incelemesi, dal koruması ve durum kontrolleri yapılandırılabilir; ancak kontroller kendiliğinden var olmaz, depo ayarlarında etkinleştirilmesi gerekir. n8n’in yerleşik sürüm farkı görünümü de yalnızca ilgili ortam özelliği etkin ve uygun plandaysa kullanılabilir."
+        },
+        {
+          "heading": "Yayını kontrollü sırayla yapın",
+          "text": "Önce test ortamında son kaydı ve bağlantıları doğrulayın, sonra yetkili kişinin onayıyla üretime taşıyın. GitHub Actions ortamları, yapılandırıldığında belirli dalları sınırlandırabilir, dağıtım onayı isteyebilir ve sırların hangi işte kullanılacağını kısıtlayabilir. Üretime geçişten sonra tetikleyicinin çalıştığını, ilk işlemlerin doğru hedefe ulaştığını ve hata kayıtlarının izlendiğini kontrol edin. Bu mekanizmalar örnek uygulama seçenekleridir; FuLab’ın her projede kurduğu veya tüm platformlarda aynı şekilde bulunduğu iddia edilmez."
+        },
+        {
+          "heading": "Geri dönüş adımını önceden hazırlayın",
+          "text": "Yayından önce son çalışan sürümün nerede tutulduğunu ve değişikliği kimin geri alacağını belirleyin. Yeni sürüm yanlış kayıt üretirse ilgili akışı durdurma, önceki onaylı sürümü geri yükleme, bağlantıları kontrol etme ve bekleyen işlemleri gözden geçirme sırasını yazın. E-posta, mesaj, ödeme veya başka sisteme aktarılmış kayıt gibi dış etkiler sürüm geri alınca kendiliğinden silinmez; gerekiyorsa düzeltme işlemi ayrıca ve yetkili kişiyle yürütülür. Geri alma planının test edilmesi FuLab önerisidir; burada gerçek bir geri yükleme testi sonucu sunulmuyor."
+        }
+      ],
+      "sources": [
+        {
+          "label": "n8n Docs — Ortamlarla çalışma ve özellik erişimi",
+          "url": "https://docs.n8n.io/administer/use-source-control-and-environments/work-with-environments"
+        },
+        {
+          "label": "n8n Docs — Git ve n8n’in kaynak kontrolü sınırları",
+          "url": "https://docs.n8n.io/administer/use-source-control-and-environments/use-git-in-n8n"
+        },
+        {
+          "label": "n8n Docs — Değişiklikleri gönderme, alma ve nelerin Git’e yazıldığı",
+          "url": "https://docs.n8n.io/administer/use-source-control-and-environments/push-and-pull-changes"
+        },
+        {
+          "label": "n8n Docs — İş akışı sürümlerini karşılaştırma",
+          "url": "https://docs.n8n.io/administer/use-source-control-and-environments/compare-versions"
+        },
+        {
+          "label": "GitHub Docs — Dal koruması ve inceleme koşulları",
+          "url": "https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches"
+        },
+        {
+          "label": "GitHub Docs — Dağıtım ortamları ve onay kapıları",
+          "url": "https://docs.github.com/en/actions/concepts/workflows-and-actions/deployment-environments"
+        },
+        {
+          "label": "GitHub Docs — Durum kontrolleri",
+          "url": "https://docs.github.com/en/pull-requests/reference/status-checks"
+        }
+      ],
+      "changeNote": "İlk sürüm, 20 Aralık 2026. n8n ve GitHub ürün davranışları resmî belgelerle kontrol edildi. Ortam planı ve sürüm koşulları açıkça belirtilmiştir. Test, gözden geçirme ve geri dönüş maddeleri FuLab önerileridir; müşteri pilotu veya ölçülmüş sonuç değildir."
     }
   ]
 }
