@@ -7,8 +7,8 @@ $policy=($_GET['ilkeler']??'')==='1';
 $article=null;
 foreach($data['articles'] as $candidate){if($candidate['slug']===$slug){$article=$candidate;break;}}
 if($slug!==''&&!$article){http_response_code(404);echo 'Rehber bulunamadı.';exit;}
-$title=$article ? $article['title'] : ($policy?'Yayın ilkeleri':'AI Rehber / Araştırmalar');
-$description=$article ? $article['description'] : 'İşletmeler için AI otomasyonu: maliyet yöntemleri, örnek iş akışları ve araştırmalar.';
+$title=$article ? $article['title'] : ($policy?'Yayın İlkeleri: AI Rehber':'AI Rehber / Araştırmalar');
+$description=$article ? $article['description'] : ($policy?'FuLab AI Rehber yayın ilkeleri: kaynak ve ölçüm, güncelleme ve onay süreci, yapay zekâ desteğinin kullanımı.':'İşletmeler için AI otomasyonu: maliyet yöntemleri, örnek iş akışları ve araştırmalar.');
 $canonical='https://fulabtr.net/ai-rehber/'.($article?'?yazi='.rawurlencode($article['slug']):($policy?'?ilkeler=1':''));
 header('Content-Type: text/html; charset=utf-8');
 header('X-Content-Type-Options: nosniff');
