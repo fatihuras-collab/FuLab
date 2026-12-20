@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1220">
+  <title>FuLab SEO — Yönetim Paneli</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#" aria-label="FuLab SEO ana sayfa">
+        <span class="brand-mark">F</span>
+        <span><b>FuLab</b><small>SEO PLATFORM</small></span>
+      </a>
+      <div class="workspace-label">ÇALIŞMA ALANI</div>
+      <button class="workspace-switch"><span class="workspace-dot"></span> Ana çalışma alanı <span class="chevron">⌄</span></button>
+      <nav class="nav">
+        <a class="nav-item active" href="#overview" data-page="overview"><span>▦</span> Genel Bakış</a>
+        <a class="nav-item" href="#sites" data-page="sites"><span>◫</span> Sitelerim <em>0</em></a>
+        <div class="nav-caption">SEO ARAÇLARI</div>
+        <a class="nav-item" href="#technical" data-page="technical"><span>⌁</span> Teknik SEO</a>
+        <a class="nav-item" href="#keywords" data-page="keywords"><span>⌕</span> Anahtar Kelimeler</a>
+        <a class="nav-item" href="#competitors" data-page="competitors"><span>◎</span> Rakip Analizi</a>
+        <a class="nav-item" href="#backlinks" data-page="backlinks"><span>↗</span> Backlink Yönetimi</a>
+        <a class="nav-item" href="#rankings" data-page="rankings"><span>⌁</span> Sıralama Takibi</a>
+        <a class="nav-item" href="#visibility" data-page="visibility"><span>✧</span> AI Görünürlük</a>
+        <div class="nav-caption">YÖNETİM</div>
+        <a class="nav-item" href="#automation" data-page="automation"><span>⟳</span> Otomasyonlar</a>
+        <a class="nav-item" href="#reports" data-page="reports"><span>▤</span> Raporlar</a>
+        <a class="nav-item" href="#settings" data-page="settings"><span>⚙</span> Ayarlar</a>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="engine-card">
+          <div class="engine-head"><span class="pulse"></span> Motor bağlantıları</div>
+          <div class="engine-row"><span>CrawlSEO</span><b class="tag pending">Kurulum bekliyor</b></div>
+          <div class="engine-row"><span>SEOVerse</span><b class="tag pending">Adaptör bekliyor</b></div>
+        </div>
+        <div class="profile"><div class="avatar">FU</div><div><b>FuLab Yönetici</b><small>Yönetici hesabı</small></div><span class="more">•••</span></div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="menu-toggle" id="menuToggle" aria-label="Menüyü aç">☰</button>
+        <div class="breadcrumb">FuLab <span>/</span> <b id="crumb">Genel Bakış</b></div>
+        <div class="top-actions"><span class="demo-badge"><i></i> Önizleme modu</span><button class="icon-button" aria-label="Bildirimler">♧</button><div class="avatar small">FU</div></div>
+      </header>
+
+      <section class="content" id="overviewPage">
+        <div class="welcome-row">
+          <div><div class="eyebrow">SEO KONTROL MERKEZİ</div><h1>Genel Bakış</h1><p class="subtext">Web sitelerinin arama performansını tek merkezden yönet.</p></div>
+          <button class="primary-button" id="addSiteButton">＋ Site ekle</button>
+        </div>
+        <div class="notice"><span class="notice-icon">i</span><div><b>Panel önizleme aşamasında</b><p>Henüz gerçek SEO verisi bağlı değil. Aşağıdaki kartlar örnek veri değil, bağlantı hazır olana kadar boş durumları gösterir.</p></div><button class="notice-close" aria-label="Kapat">×</button></div>
+
+        <div class="section-title"><div><h2>Performans özeti</h2><p>Bağlantı kurulduğunda güncel metriklerin burada görünecek.</p></div><span class="period-pill">Son 28 gün　⌄</span></div>
+        <div class="metrics">
+          <article class="metric-card"><div class="metric-top"><span>Organik tıklama</span><span class="metric-icon blue">↗</span></div><strong>—</strong><small>Search Console bağlantısı bekleniyor</small></article>
+          <article class="metric-card"><div class="metric-top"><span>Gösterim</span><span class="metric-icon violet">◉</span></div><strong>—</strong><small>Search Console bağlantısı bekleniyor</small></article>
+          <article class="metric-card"><div class="metric-top"><span>Ortalama konum</span><span class="metric-icon green">⌁</span></div><strong>—</strong><small>Sıralama verisi henüz yok</small></article>
+          <article class="metric-card"><div class="metric-top"><span>Tarama sağlığı</span><span class="metric-icon orange">⌘</span></div><strong>—</strong><small>İlk teknik tarama bekleniyor</small></article>
+        </div>
+
+        <div class="dashboard-grid">
+          <article class="panel chart-panel"><div class="panel-heading"><div><h2>Organik performans</h2><p>Günlük tıklama ve gösterim trendi</p></div><span class="soft-label">Veri bekleniyor</span></div><div class="empty-chart"><div class="chart-grid"><i></i><i></i><i></i><i></i></div><div class="chart-empty-icon">⌁</div><b>Henüz performans verisi yok</b><span>Bir site ekleyip Search Console bağlantısını tamamladığında grafik burada oluşacak.</span></div></article>
+          <article class="panel"><div class="panel-heading"><div><h2>SEO motorları</h2><p>Entegrasyon durumu</p></div><span class="dots">•••</span></div><div class="connection-item"><div class="connection-logo crawl">C</div><div class="connection-info"><b>CrawlSEO</b><small>Teknik tarama · Core Web Vitals</small></div><span class="status-dot waiting"></span></div><div class="connection-item"><div class="connection-logo seo">S</div><div class="connection-info"><b>SEOVerse</b><small>Anahtar kelime · Rakip · Backlink</small></div><span class="status-dot waiting"></span></div><div class="connection-foot">Bağlantılar yapılandırıldığında durumları otomatik güncellenecek.</div></article>
+        </div>
+
+        <div class="section-title sites-heading"><div><h2>Web sitelerin</h2><p>SEO çalışmalarını buradan takip et.</p></div><button class="text-button" id="viewSites">Tüm siteler →</button></div>
+        <div class="panel site-empty"><div class="site-empty-icon">＋</div><b>Henüz bir web sitesi eklemedin</b><span>İlk siteni ekleyerek SEO analizlerini tek panelde toplamaya başlayabilirsin.</span><button class="secondary-button" id="addFirstSite">İlk sitemi ekle</button></div>
+        <footer>FuLab SEO <span>·</span> Akıllı SEO yönetim platformu <span class="footer-right">Güvenli entegrasyon mimarisi</span></footer>
+      </section>
+
+      <section class="content secondary-page" id="placeholderPage" hidden>
+        <div class="eyebrow">FU LAB SEO ARAÇLARI</div><h1 id="placeholderTitle">Sitelerim</h1>
+        <p class="subtext" id="placeholderText">Bu modül entegrasyon aşamasında.</p>
+        <div class="panel module-placeholder"><div class="module-icon">✧</div><h2>Bu alan hazırlanıyor</h2><p>Önce SEO motorlarının güvenli bağlantısını tamamlayacağız. Ardından bu modül gerçek verilerle çalışacak.</p><span class="soft-label">Geliştirme aşamasında</span></div>
+      </section>
+    </main>
+  </div>
+  <div class="modal-backdrop" id="siteModal" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="modalClose" aria-label="Kapat">×</button>
+      <div class="eyebrow">YENİ PROJE</div><h2 id="modalTitle">Web sitesi ekle</h2><p>İlk aşamada yalnızca site adresini alıyoruz. Motor bağlantısı sonraki adımda yapılacak.</p>
+      <form id="siteForm"><label for="siteUrl">Web sitesi adresi</label><input id="siteUrl" type="url" placeholder="https://ornek.com" required><div class="form-actions"><button type="button" class="secondary-button" id="cancelModal">Vazgeç</button><button class="primary-button" type="submit">Devam et</button></div></form>
+      <div class="form-message" id="formMessage" role="status"></div>
+    </div>
+  </div>
+  <script src="./app.js"></script>
+</body>
+</html>
