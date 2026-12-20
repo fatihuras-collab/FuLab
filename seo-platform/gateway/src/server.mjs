@@ -1,4 +1,5 @@
 import http from "node:http";
+import { timingSafeEqual } from "node:crypto";
 
 const PORT = Number(process.env.PORT || 3080);
 const GATEWAY_TOKEN = process.env.FULAB_GATEWAY_TOKEN || "";
@@ -98,7 +99,7 @@ function safeEqual(a, b) {
 
 function cryptoTimingSafeEqual(a, b) {
   // Avoid an extra dependency while using Node's constant-time comparison.
-  return globalThis.crypto.timingSafeEqual(a, b);
+  return timingSafeEqual(a, b);
 }
 
 async function proxy(req, res, target, extraHeaders = {}) {
