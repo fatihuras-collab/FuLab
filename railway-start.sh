@@ -10,6 +10,18 @@ a2enmod mpm_prefork 2>/dev/null || true
 
 printf 'Listen %s\n' "$PORT" > /etc/apache2/ports.conf
 sed -i "s/<VirtualHost \*:80>/<VirtualHost *:$PORT>/" /etc/apache2/sites-available/000-default.conf
-printf 'ServerName localhost\n' > /etc/apache2/conf-enabled/fulab.conf
+cat > /etc/apache2/conf-enabled/fulab.conf <<'CONF'
+ServerName localhost
+# www'li adres asil adrese kalici olarak yonlenir (yol ve sorgu korunur).
+# Yalnizca www.fulabtr.net icin calisir; diger alan adlarini etkilemez.
+<If "%{HTTP_HOST} == 'www.fulabtr.net'">
+    Redirect permanent / https://fulabtr.net/
+</If>
+CONF
+# Yapilandirma hataliysa site kapanmasin: yonlendirmesiz haliyle devam et.
+if ! apache2ctl configtest >/dev/null 2>&1; then
+    echo 'fulab.conf gecersiz, yonlendirme devre disi' >&2
+    printf 'ServerName localhost\n' > /etc/apache2/conf-enabled/fulab.conf
+fi
 exec apache2-foreground
 
