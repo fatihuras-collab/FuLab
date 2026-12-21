@@ -1,7 +1,7 @@
 # FuLab — Natro kurulum ve etkinleştirme
 
 ## Pakette bugün çalışanlar
-- 18 sayfalık site, fatih@fulabtr.net e-posta bağlantısı ve +90 555 104 80 80 WhatsApp ikonu.
+- 18 sayfalık site, fatih@fulabtr.net e-posta bağlantısı ve +90 551 210 80 80 WhatsApp ikonu.
 - Asistan 5 soruyla sektör, ihtiyaç, mevcut araçlar, hedef ve zamanlamayı toplar.
 - Özet ziyaretçi tarafından düzenlenip onaylanır. WhatsApp paylaşımı sohbet açar; mesajı ziyaretçi gönderir. E-posta taslağını da ziyaretçi kendi uygulamasında gönderir.
 - API anahtarı olmadan yönlendirmeli mod çalışır. Bu mod kendisini yapay zeka olarak tanıtmaz.
