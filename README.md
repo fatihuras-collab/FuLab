@@ -4,7 +4,7 @@ ZIP'i açın; dist/index.html ile siteyi önizleyin. 18 sayfa, özgün FuLab log
 
 ## Tamamlananlar
 - E-posta: fatih@fulabtr.net.
-- Telefon/WhatsApp: +90 555 104 80 80.
+- Telefon/WhatsApp: +90 551 210 80 80.
 - Tüm sayfalarda sabit WhatsApp ikonu, asistan bağlantısı ve altbilgi iletişim bilgileri.
 - asistan.html: 5 adımda ihtiyaç toplama, düzenlenebilir özet, müşteri onayı, WhatsApp paylaşımı, e-posta taslağı, TXT indirme.
 - Sunucu kurulduğunda SMTP üzerinden doğrudan talep gönderimi.
